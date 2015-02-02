@@ -98,7 +98,7 @@ Example
 ## Data retrieval ##
 
 Beside the direct access to the observations of a **TsData**, through its *get(), set()* methods (using 0-based indexes), users can retrieve information by means of a **TsDataBlock** or by means of an iterator (**YearIterator, PeriodIterator**).
-Basically, a **TsDataBlock** is just a [DataBlock](Data-Block) enriched by information corresponding to the time periods of its elements and **YearIterator**, **PeriodIterator** are iterators on specific **TsDataBlocks** of a series, i.e. years or same periods of the year.
+Basically, a **TsDataBlock** is just a [DataBlock](Data-Blocks) enriched by information corresponding to the time periods of its elements and **YearIterator**, **PeriodIterator** are iterators on specific **TsDataBlocks** of a series, i.e. years or same periods of the year.
 Working on time series through **TsDataBlock** is always more efficient than using a direct access to the data.
 
 ![](./images/tsdatablock.png)
