@@ -11,7 +11,7 @@ For retrieving an individual cell, we use:
 
     double a10=M.get(1,0);
 
-Accessing a matrix cell by cell is expansive. The library is designed for retrieving range of cells, by means of **DataBlocks**. A **DataBlock** is simply a set of data equally spaced in an array of doubles.
+Accessing a matrix cell by cell is expansive. The library is designed for retrieving range of cells, by means of [DataBlocks](.\Data_Blocks).
 
 Apart from DataBlocks, matrices can be efficiently handled by means of **SubMatrix** objects, which are simply partial views of the underlying matrix. 
 It is important to note that a **Matrix** owns its data, while a **DataBlock** or a **SubMatrix** refers to data contained in a given Matrix: changing a **DataBlock** or a **SubMatrix** modifies the underlying **Matrix**.
