@@ -4,4 +4,4 @@ The main objective of this wiki is to give a first introduction to the Java libr
 
 The main topics handled by the algorithmic lybrary of jdemetra-core (jtstoolkit.jar) are presented in the following chart:
 
-![](./images/jtstoolkit.png) 
+![](tstoolkit.png) 
