@@ -1,8 +1,8 @@
 + [Overview](Algorithmic-Modules)
 + Basic concepts
   + [DataBlock](DataBlock)
-  + [Time series](Time-Series)
   + [Matrix](Matrix)
+  + [Time series](Time-Series)
 + Algorithms
   + Seasonal adjustment
     + [Tramo-Seats](Tramo-Seats)
