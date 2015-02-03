@@ -243,10 +243,10 @@ B.randomize();
 // Use Householder (without pivoting). A good compromise between speed and accuracy.
 ILinearSystemSolver solver = new Householder(false);
 solver.decompose(A.clone());
-Matrix C1 = solver.solve(B.clone());
+Matrix C1 = solver.solve(B);
 
 // Use LU decomposition (with pivoting). The fastest solution of the library (20% faster than Householder).
 ILinearSystemSolver solver = new CroutDoolittle();
 solver.decompose(A.clone());
-Matrix C2 = solver.solve(B.clone());
+Matrix C2 = solver.solve(B);
 ````
