@@ -1,14 +1,11 @@
-
-
-
-Checking of the last observations (Terror-like)
+### Checking of the last observations (Terror-like)
 Terror is a popular tool for detecting anomalies in the last observation(s). The tool simply compares the out of sample forecasts of the series (shortened by the corresponding number of observations) with the actual figures. The differences are expressed in function of the standard error of the forecasts. The class ec.tstoolkit.modelling.arima.CheckLast is a straightforward implementation of Terror. 
 
 Observations will be considered as abnormal when the relative forecast errors (in absolute term) will exceed a given threshold. A typical threshold will lie between 4 and 5 (higher values mean lower sensitivity). A CheckLast object will return the relative forecast error (getScores) as well as the forecasts (getActualValues)
 
 We provide below some examples on the use of the tool.
 
-Basic use
+#### Basic use
 
 ````java
         CheckLast tramoTerror = new CheckLast(TramoSpecification.TR5.build());
@@ -22,7 +19,7 @@ Basic use
         System.out.println(xTerror.getScore(0));
 ````
 
-Complete example
+#### Complete example
 
 ````java
         // time series creation
