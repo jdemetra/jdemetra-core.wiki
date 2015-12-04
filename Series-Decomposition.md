@@ -2,8 +2,8 @@
 
 Additive decomposition
 
-![](.\images\sdecomp_add.png)
+![](./images/sdecomp_add.png)
 
 Multiplicative decomposition
 
-![](.\images\sdecomp_mul.png)
+![](./images/sdecomp_mul.png)
