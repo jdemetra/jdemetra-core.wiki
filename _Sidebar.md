@@ -5,7 +5,7 @@
   + [Time series](Time-Series)
 + Statistical concepts
   + Tests
-      + [white noise tests](White-Noise)
+      + [White noise tests](White-Noise)
       + [Seasonality tests](Seasonality-Tests)
 + Algorithms
   + Seasonal adjustment
