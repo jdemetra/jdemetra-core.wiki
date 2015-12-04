@@ -5,7 +5,7 @@
   + [Time series](Time-Series)
 + Statistical concepts
   + Tests
-      + [Seasonality tests](SeasonalityTests)
+      + [Seasonality tests](Seasonality-Tests)
 + Algorithms
   + Seasonal adjustment
     + [Tramo-Seats](Tramo-Seats)
