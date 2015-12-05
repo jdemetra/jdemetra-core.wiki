@@ -1,14 +1,23 @@
 # Default series decomposition
 
-Additive decomposition
+The usual seasonal adjustment methods consist in a pre-processing step, which models deterministic effects by means of a linear regression and in a decomposition step, which splits the so-called linearized series in its trend, seasonal and irregular component.  
+We describe below the decomposition considered in JD+. The different equations explain the relationships between the components and the meaning of the codes used in JD+ to identify them.
+
+We consider separately the additive and the multiplicative cases
+
+### Regression model
+
+The regression model contains calendar variables (trading days, including leap year, Easter and other moving holidays effects), outliers and other regression variables.
+
+#### Additive decomposition
 ````
 y_c=α∙cal+β∙out+γ∙reg+μ
 ````
-Multiplicative decomposition
+#### Multiplicative decomposition
 ````
 ln(y_c)-ln(lp)=α∙cal+β∙out+γ∙reg+μ
 ````
-Decomposition of the regression effects
+The different regression effects are split as follows
 ````
 cal=[tde ee omhe]
 out=[out_t out_s out_i]
@@ -32,3 +41,35 @@ reg=[reg_t reg_s reg_i reg_sa reg_y reg_u]
 | Reg_u | Regression variables unallocated to a component | x | p | p | p | p |
 
 _p_ stands for partially, _IV(p)_ for intervention variables (partially)
+
+
+### Decomposition of the stochastic component
+
+In the following equations, the coefficients have been omitted 
+
+#### Additive decomposition
+````
+reg_u+μ=y_cmp=t_cmp+s_cmp+i_cmp
+t_cmp=t_lin, s_cmp=s_lin, i_cmp=i_lin
+````
+#### Multiplicative decomposition
+````
+ln(reg_u+μ)=y_lin=t_lin+s_lin+i_lin
+reg_u∙μ=y_cmp=t_cmp∙s_cmp∙i_cmp
+````
+
+### Final decomposition
+
+#### Additive decomposition
+````
+t=out_t+reg_t+t_cmp
+s=cal+out_s+reg_s+s_cmp
+cal=tde+lp+ee+omhe
+i=out_i+reg_i+i_cmp
+sa=t+i+reg_sa=y_c-reg_y-s
+y_c=t+s+i+reg_y
+````
+#### Multiplicative decomposition
+````
+````
+
