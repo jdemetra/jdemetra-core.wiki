@@ -71,5 +71,94 @@ y_c=t+s+i+reg_y
 ````
 #### Multiplicative decomposition
 ````
+t=out_t∙reg_t∙t_cmp
+cal=tde∙lp∙ee∙omhe
+s=cal∙out_s∙reg_st∙s_cmp
+i=out_i∙reg_i∙i_cmp
+sa=t∙i∙reg_sa=y_c/(reg_y∙s)
+y_c/reg_y=t∙s∙i
 ````
+
+Besides the codes defined above, JD+ uses the suffixes _f to indicate forecasts and when it makes sense,
+_e, (_ef) for standard deviations (on forecasts)
+
+### Exhaustive list of the codes
+
+|code|definition|
+|----|----------|
+|y|original series|
+|y_c|original series completed for missing values|
+|y_f|forecasts of the original series|
+|y_ef|forecasts errors for the original series|
+|t|final trend|
+|t_f|forecasts of t|
+|s|final seasonal|
+|s_f|forecasts of s|
+|sa|final seasonally adjusted series|
+|sa_f|forecasts of sa (usually identical to t_f)|
+|i|final irregular|
+|i_f|forecasts of i (usually 0 or 1)|
+|cal|calendar effects|
+|cal_f|forecasts of cal|
+|ycal|original series corrected for calendar effects|
+|ycal_f|forecasts of ycal|
+|tde|trading days effects (including leap year)|
+|tde_f|forecasts of tde|
+|ee|Easter effect|
+|ee_f|forecasts of ee|
+|omhe|other moving holidays effects|
+|omhe_f|forecasts of omhe|
+|out|outliers effects|
+|out_f|forecasts of out|
+|out_t|outliers associated to t (LS)|
+|out_t_f|forecasts of out_t|
+|out_s|outliers associated to s (SO, SLS)|
+|out_s_f|forecasts of out_s|
+|out_i|outliers associated to i (TC, AO)|
+|out_i_f|forecasts of out_i|
+|reg|all other regression effects|
+|reg_f|forecasts of reg|
+|reg_u|regression effects not associated to a component|
+|reg_u_f|forecasts of reg_u|
+|reg_y|regression effects associated to y|
+|reg_y_f|forecasts of reg_y|
+|reg_sa|regression effects associated to sa|
+|reg_sa_f|forecasts of reg_sa|
+|reg_t|regression effects associated to t|
+|reg_t_f|forecasts of reg_t|
+|reg_s|regression effects associated to s|
+|reg_s_f|forecasts of reg_s|
+|reg_i|regression effects associated to i|
+|reg_i_f|forecasts of reg_i|
+|y_lin|linearized series|
+|y_lin_f|forecasts of y_lin|
+|t_lin|linearized trend|
+|t_lin_f|forecasts of t_lin|
+|t_lin_ef|forecast errors of t_lin|
+|s_lin|linearized seasonal|
+|s_lin_f|forecasts of s_lin|
+|s_lin_ef|forecast errors of s_lin|
+|i_lin|linearized irregular|
+|i_lin_f|forecasts of i_lin|
+|i_lin_ef|forecast errors of i_lin|
+|sa_lin|linearized seasonally adjusted series|
+|sa_lin_f|forecasts of sa_lin|
+|sa_lin_ef|forecast errors of sa_lin|
+|y_cmp|linearized component (level)|
+|y_cmp_f|forecasts of y_cmp|
+|t_cmp|linearized trend component|
+|t_cmp_f|forecasts of t_cmp|
+|t_cmp_ef|forecast errors of t_cmp|
+|s_cmp|linearized seasonal component|
+|s_cmp_f|forecasts of s_cmp|
+|s_cmp_ef|forecast errors of s_cmp|
+|i_cmp|linearized irregular component|
+|i_cmp_f|forecasts of i_lin|
+|i_cmp_ef|forecast errors of i_lin|
+|sa_cmp|linearized seasonally adjusted component|
+|sa_cmp_f|forecasts of sa_cmp|
+|sa_cmp_ef|forecast errors of sa_cmp|
+
+
+
 
