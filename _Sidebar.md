@@ -8,6 +8,8 @@
       + [White noise tests](White-Noise)
       + [Seasonality tests](Seasonality-Tests)
 + Algorithms
+  + RegArima modeling
+    + [Pre-processing model](Preprocessing)
   + Seasonal adjustment
     + [Default series decomposition](Series-Decomposition)
     + [Tramo-Seats](Tramo-Seats)
