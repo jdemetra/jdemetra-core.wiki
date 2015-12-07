@@ -36,4 +36,9 @@ TsVariableSelection<ICalendarVariable> sel = model.description.buildRegressionVa
     if (test.accept(model.estimation.getLikelihood(), model.description.getArimaComponent().getFreeParametersCount(), pos, null))
          System.out.println(test.getTest().getPValue());
 }
+
+// Also...
+TsData forecasts = model.forecast(60, false);
+TsData backcasts = model.backcast(60, false);
+
 ````
