@@ -27,7 +27,7 @@ CompositeResults rslts = TramoSeatsProcessingFactory.process(input, rsafull);
 PreprocessingModel model = rslts.get("preprocessing", PreprocessingModel.class);
 
 // Find the Tradingdays/Leap year in the list of the used variables
-TsVariableSelection<ICalendarVariable> sel = model.description.buildRegressionVariables().select(ICalendarVariable.class); if (!sel.isEmpty()) {
+TsVariableSelection<ICalendarVariable> sel = model.description.buildRegressionVariables().select(ICalendarVariable.class);   if (!sel.isEmpty()) {
     // Find the position of the variables
     int[] pos = sel.getPositions();
     // Create a joint F-test at the 1% level
